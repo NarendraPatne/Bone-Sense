@@ -1,0 +1,65 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+frontend/.venv/
+frontend/node_modules/
+
+# Environment/config files
+.env
+.env.local
+.env.*.local
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.seed
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# IDE/editor folders
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+
+# Static outputs and reports (optional - keep if you don't want to commit generated files)
+static/reports/
+static/heatmaps/
+
+# Backend models directory (ignore large model files)
+backend/models/
+backend/models/**
+
+# Misc
+*.bak
+*.tmp
